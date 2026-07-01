@@ -1,0 +1,16 @@
+{
+  "fields": [
+    { "path": "candidate_id", "from": "candidate_id", "type": "string", "required": true },
+    { "path": "full_name", "from": "full_name", "type": "string" },
+    { "path": "emails", "from": "emails[]", "type": "string[]" },
+    { "path": "phones", "from": "phones[]", "type": "string[]" },
+    { "path": "location", "from": "location", "type": "object" },
+    { "path": "links", "from": "links", "type": "object" },
+    { "path": "headline", "from": "headline", "type": "string" },
+    { "path": "skills", "from": "skills", "type": "array" },
+    { "path": "experience", "from": "experience", "type": "array" },
+    { "path": "education", "from": "education", "type": "array" }
+  ],
+  "include_confidence": true,
+  "on_missing": "null"
+}

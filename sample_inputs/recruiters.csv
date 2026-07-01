@@ -1,0 +1,4 @@
+name,email,phone,current_company,title
+Octocat,octocat@github.com,+1 555-0100,GitHub Inc,Mascot Engineer
+Jane Doe,jane.doe@example.com,,Acme Corp,Backend Engineer
+John Smith,,+91 98765 43210,,Data Analyst
