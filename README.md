@@ -4,7 +4,7 @@ Merges candidate data from a **structured source (recruiter CSV)** and an **unst
 (GitHub profile URL, via the public GitHub REST API)** into one clean, canonical candidate profile
 per person, with per-field provenance and confidence, and a runtime-configurable output projection.
 
-See `<YourFullName>_<YourEmail>_Eightfold.pdf` for the full design writeup (pipeline stages, merge
+See `Shreya S_sshreyakp@gmail.com_Eightfold.pdf` for the full design writeup (pipeline stages, merge
 policy, confidence formula, edge cases, and descoped items).
 
 ## Setup
